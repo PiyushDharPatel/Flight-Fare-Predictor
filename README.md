@@ -41,7 +41,7 @@ Predict flight fares for various airlines across different routes using machine 
 
 | Model | Accuracy |
 |-------|----------|
-| Random Forest Regressor | 81% |
+| Random Forest Regressor | 86% |
 | Linear Regression | 63% |
 | KNN Regressor | 68% |
 | Decision Tree Regressor | 69% |
